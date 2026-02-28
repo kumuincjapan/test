@@ -1,0 +1,49 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// 送信者プロフィール（フォームに入力する情報）
+model SenderProfile {
+  id          Int      @id @default(autoincrement())
+  name        String   // 氏名
+  email       String   // メールアドレス
+  company     String?  // 会社名
+  phone       String?  // 電話番号
+  department  String?  // 部署名
+  message     String   // メッセージ本文テンプレート
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+// 送信先企業
+model Company {
+  id          Int          @id @default(autoincrement())
+  name        String       // 企業名
+  url         String       // お問い合わせフォームURL
+  notes       String?      // メモ
+  createdAt   DateTime     @default(now())
+  updatedAt   DateTime     @updatedAt
+  submissions Submission[]
+}
+
+// 送信履歴
+// status: "PENDING" | "SUCCESS" | "FAILED"
+model Submission {
+  id           Int       @id @default(autoincrement())
+  companyId    Int
+  company      Company   @relation(fields: [companyId], references: [id], onDelete: Cascade)
+  status       String    @default("PENDING")
+  errorMessage String?   // エラーメッセージ
+  screenshot   String?   // スクリーンショットパス
+  submittedAt  DateTime  @default(now())
+  completedAt  DateTime? // 完了日時
+}
