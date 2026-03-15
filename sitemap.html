@@ -5,11 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>サイトマップ - 三洋商事株式会社</title>
   <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       font-family: 'Hiragino Sans', 'Yu Gothic', 'Meiryo', sans-serif;
@@ -23,114 +19,87 @@
       color: #fff;
       padding: 24px 40px;
     }
-
-    header h1 {
-      font-size: 1.6rem;
-      font-weight: bold;
-    }
-
-    header p {
-      font-size: 0.9rem;
-      margin-top: 4px;
-      opacity: 0.85;
-    }
+    header h1 { font-size: 1.6rem; font-weight: bold; }
+    header p  { font-size: 0.9rem; margin-top: 4px; opacity: 0.85; }
 
     main {
-      max-width: 1000px;
+      max-width: 860px;
       margin: 40px auto;
-      padding: 0 20px;
+      padding: 0 20px 40px;
     }
 
-    .section {
+    /* 大カテゴリー */
+    .cat-large {
+      margin-bottom: 28px;
       background: #fff;
       border-radius: 8px;
-      margin-bottom: 24px;
       overflow: hidden;
       box-shadow: 0 2px 6px rgba(0,0,0,0.08);
     }
 
-    .section-header {
+    .cat-large > .label {
       background-color: #1a6e3c;
       color: #fff;
       padding: 12px 20px;
       font-size: 1rem;
       font-weight: bold;
-      display: flex;
-      align-items: center;
-      gap: 8px;
     }
 
-    .section-header .icon {
-      font-size: 1.2rem;
-    }
-
-    .section-body {
-      padding: 16px 20px;
-    }
-
-    .top-link {
-      display: inline-block;
-      font-size: 1rem;
-      font-weight: bold;
-      color: #1a6e3c;
-      text-decoration: none;
-      padding: 8px 0;
-    }
-
-    .top-link:hover {
-      text-decoration: underline;
-    }
-
-    .sub-list {
+    /* 中カテゴリーのリスト */
+    .cat-mid-list {
       list-style: none;
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 8px;
-      margin-top: 12px;
+      padding: 12px 20px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
     }
 
-    .sub-list li a {
-      display: block;
-      padding: 8px 12px;
-      border-left: 3px solid #1a6e3c;
-      text-decoration: none;
-      color: #333;
-      font-size: 0.9rem;
-      background-color: #f9f9f9;
-      border-radius: 0 4px 4px 0;
-      transition: background 0.2s;
+    /* 中カテゴリー */
+    .cat-mid {
+      border-left: 4px solid #1a6e3c;
+      padding-left: 12px;
     }
 
-    .sub-list li a:hover {
-      background-color: #e8f5ee;
-      color: #1a6e3c;
-    }
-
-    .sub-group {
-      margin-top: 12px;
-    }
-
-    .sub-group-title {
-      font-size: 0.85rem;
+    .cat-mid > .label {
+      font-size: 0.95rem;
       font-weight: bold;
-      color: #666;
-      margin-bottom: 6px;
-      padding-left: 4px;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
+      color: #1a6e3c;
+      margin-bottom: 4px;
+    }
+
+    /* URLリスト */
+    .url-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding-left: 8px;
+    }
+
+    .url-list li::before {
+      content: "- ";
+      color: #888;
+    }
+
+    .url-list li a {
+      font-size: 0.85rem;
+      color: #555;
+      text-decoration: none;
+      word-break: break-all;
+    }
+
+    .url-list li a:hover {
+      color: #1a6e3c;
+      text-decoration: underline;
     }
 
     footer {
       text-align: center;
-      padding: 30px;
+      padding: 24px;
       font-size: 0.8rem;
       color: #888;
     }
-
-    footer a {
-      color: #1a6e3c;
-      text-decoration: none;
-    }
+    footer a { color: #1a6e3c; text-decoration: none; }
   </style>
 </head>
 <body>
@@ -142,180 +111,367 @@
 
 <main>
 
-  <!-- トップページ -->
-  <div class="section">
-    <div class="section-header">
-      <span class="icon">🏠</span> トップページ
-    </div>
-    <div class="section-body">
-      <a class="top-link" href="https://sanyo-syoji.co.jp/index-top.html" target="_blank">
-        https://sanyo-syoji.co.jp/index-top.html
-      </a>
-    </div>
-  </div>
-
-  <!-- トピックス -->
-  <div class="section">
-    <div class="section-header">
-      <span class="icon">📰</span> トピックス・お知らせ
-    </div>
-    <div class="section-body">
-      <a class="top-link" href="https://sanyo-syoji.co.jp/topics/" target="_blank">
-        トピックス一覧
-      </a>
-      <p style="font-size:0.85rem; color:#666; margin-top:6px;">2007年〜現在までのニュースアーカイブあり</p>
-    </div>
-  </div>
-
-  <!-- 会社情報 -->
-  <div class="section">
-    <div class="section-header">
-      <span class="icon">🏢</span> 会社情報
-    </div>
-    <div class="section-body">
-      <a class="top-link" href="https://sanyo-syoji.co.jp/company/index.html" target="_blank">
-        会社情報トップ
-      </a>
-      <ul class="sub-list">
-        <li><a href="https://sanyo-syoji.co.jp/company/about.html" target="_blank">会社概要</a></li>
-        <li><a href="https://sanyo-syoji.co.jp/company/message.html" target="_blank">代表者メッセージ</a></li>
-        <li><a href="https://sanyo-syoji.co.jp/company/philosophy.html" target="_blank">経営理念</a></li>
-        <li><a href="https://sanyo-syoji.co.jp/company/motto.html" target="_blank">社訓</a></li>
-        <li><a href="https://sanyo-syoji.co.jp/company/guideline.html" target="_blank">行動指針</a></li>
-        <li><a href="https://sanyo-syoji.co.jp/company/humanrightspolicy.html" target="_blank">人権方針</a></li>
-        <li><a href="https://sanyo-syoji.co.jp/company/history.html" target="_blank">沿革</a></li>
-        <li><a href="https://sanyo-syoji.co.jp/company/customer.html" target="_blank">主要取引先</a></li>
-        <li><a href="https://sanyo-syoji.co.jp/company/accounts.html" target="_blank">財務情報</a></li>
-        <li><a href="https://sanyo-syoji.co.jp/company/release.html" target="_blank">廃棄物処理公表</a></li>
-      </ul>
-    </div>
-  </div>
-
-  <!-- 事業内容 -->
-  <div class="section">
-    <div class="section-header">
-      <span class="icon">♻️</span> 事業内容
-    </div>
-    <div class="section-body">
-      <a class="top-link" href="https://sanyo-syoji.co.jp/works/index.html" target="_blank">
-        事業内容トップ
-      </a>
-
-      <div class="sub-group">
-        <p class="sub-group-title">サービス</p>
-        <ul class="sub-list">
-          <li><a href="https://sanyo-syoji.co.jp/works/service_pc.html" target="_blank">PC・モバイル機器リサイクル</a></li>
-          <li><a href="https://sanyo-syoji.co.jp/works/service_telecom.html" target="_blank">通信機器リサイクル</a></li>
-          <li><a href="https://sanyo-syoji.co.jp/works/service_construct.html" target="_blank">解体工事</a></li>
-          <li><a href="https://sanyo-syoji.co.jp/works/workflow_flow.html" target="_blank">リサイクルフロー</a></li>
-          <li><a href="https://sanyo-syoji.co.jp/works/equip.html" target="_blank">設備・機器</a></li>
-          <li><a href="https://sanyo-syoji.co.jp/works/license.html" target="_blank">許認可</a></li>
+  <!-- ① トップページ -->
+  <div class="cat-large">
+    <div class="label">トップページ</div>
+    <ul class="cat-mid-list">
+      <li class="cat-mid">
+        <div class="label">トップページ</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/index-top.html" target="_blank">https://sanyo-syoji.co.jp/index-top.html</a></li>
         </ul>
-      </div>
+      </li>
+    </ul>
+  </div>
 
-      <div class="sub-group">
-        <p class="sub-group-title">特長・強み</p>
-        <ul class="sub-list">
-          <li><a href="https://sanyo-syoji.co.jp/works/chara_compare.html" target="_blank">他社との比較</a></li>
-          <li><a href="https://sanyo-syoji.co.jp/works/chara_manage.html" target="_blank">データ管理</a></li>
-          <li><a href="https://sanyo-syoji.co.jp/works/chara_zero.html" target="_blank">ゼロエミッション</a></li>
-          <li><a href="https://sanyo-syoji.co.jp/works/chara_security.html" target="_blank">情報セキュリティ</a></li>
-          <li><a href="https://sanyo-syoji.co.jp/works/chara_safemng.html" target="_blank">安全管理</a></li>
+  <!-- ② トピックス -->
+  <div class="cat-large">
+    <div class="label">トピックス・お知らせ</div>
+    <ul class="cat-mid-list">
+      <li class="cat-mid">
+        <div class="label">トピックス一覧</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/topics/" target="_blank">https://sanyo-syoji.co.jp/topics/</a></li>
         </ul>
-      </div>
-    </div>
+      </li>
+    </ul>
   </div>
 
-  <!-- CSR・環境への取り組み -->
-  <div class="section">
-    <div class="section-header">
-      <span class="icon">🌿</span> CSR・環境への取り組み
-    </div>
-    <div class="section-body">
-      <a class="top-link" href="https://sanyo-syoji.co.jp/csr/index.html" target="_blank">
-        CSRトップ
-      </a>
-      <ul class="sub-list">
-        <li><a href="https://sanyo-syoji.co.jp/csr/csr_info.html" target="_blank">CSR情報</a></li>
-        <li><a href="https://sanyo-syoji.co.jp/csr/message.html" target="_blank">未来創造事業部メッセージ</a></li>
-        <li><a href="https://sanyo-syoji.co.jp/csr/osouji/index.html" target="_blank">清掃活動プロジェクト</a></li>
-        <li><a href="https://sanyo-syoji.co.jp/csr/cont_ecoschool.html" target="_blank">SDGsエコスクール</a></li>
-        <li><a href="https://sanyo-syoji.co.jp/csr/ecofirst.html" target="_blank">エコファースト</a></li>
-        <li><a href="https://sanyo-syoji.co.jp/csr/cont_festival.html" target="_blank">フェスティバルイベント</a></li>
-        <li><a href="https://sanyo-syoji.co.jp/csr/cont_book.html" target="_blank">環境絵本</a></li>
-        <li><a href="https://sanyo-syoji.co.jp/csr/handicap.html" target="_blank">チャレンジド雇用</a></li>
-        <li><a href="https://sanyo-syoji.co.jp/csr/bltproject.html" target="_blank">BLTプロジェクト</a></li>
-      </ul>
-    </div>
-  </div>
-
-  <!-- 採用情報 -->
-  <div class="section">
-    <div class="section-header">
-      <span class="icon">👥</span> 採用情報
-    </div>
-    <div class="section-body">
-      <a class="top-link" href="https://sanyo-syoji.co.jp/recruit/index.html" target="_blank">
-        採用情報トップ
-      </a>
-      <ul class="sub-list">
-        <li><a href="https://sanyo-syoji.co.jp/recruit/message.html" target="_blank">採用メッセージ</a></li>
-        <li><a href="https://sanyo-syoji.co.jp/recruit/movie.html" target="_blank">会社紹介ムービー</a></li>
-        <li><a href="https://sanyo-syoji.co.jp/recruit/owkr_01.html" target="_blank">先輩社員からのメッセージ</a></li>
-        <li><a href="https://sanyo-syoji.co.jp/recruit/recruit-outline.html" target="_blank">募集要項</a></li>
-        <li><a href="https://sanyo-syoji.co.jp/recruit/recruit-entry.html" target="_blank">応募フォーム</a></li>
-      </ul>
-    </div>
-  </div>
-
-  <!-- お問い合わせ -->
-  <div class="section">
-    <div class="section-header">
-      <span class="icon">✉️</span> お問い合わせ
-    </div>
-    <div class="section-body">
-      <a class="top-link" href="https://sanyo-syoji.co.jp/contact/index.html" target="_blank">
-        お問い合わせフォーム
-      </a>
-    </div>
-  </div>
-
-  <!-- サイト情報 -->
-  <div class="section">
-    <div class="section-header">
-      <span class="icon">📄</span> サイト情報
-    </div>
-    <div class="section-body">
-      <ul class="sub-list">
-        <li><a href="https://sanyo-syoji.co.jp/info/privacy.html" target="_blank">プライバシーポリシー</a></li>
-        <li><a href="https://sanyo-syoji.co.jp/info/sitepolicy.html" target="_blank">サイトポリシー</a></li>
-      </ul>
-    </div>
-  </div>
-
-  <!-- 関連会社・SNS -->
-  <div class="section">
-    <div class="section-header">
-      <span class="icon">🔗</span> 関連会社・SNS
-    </div>
-    <div class="section-body">
-      <div class="sub-group">
-        <p class="sub-group-title">関連会社</p>
-        <ul class="sub-list">
-          <li><a href="https://sanyo-traffico.co.jp/" target="_blank">三洋トラフィコ株式会社</a></li>
-          <li><a href="https://www.data-busters.co.jp/" target="_blank">データバスターズ株式会社</a></li>
+  <!-- ③ 会社情報 -->
+  <div class="cat-large">
+    <div class="label">会社情報</div>
+    <ul class="cat-mid-list">
+      <li class="cat-mid">
+        <div class="label">会社情報トップ</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/company/index.html" target="_blank">https://sanyo-syoji.co.jp/company/index.html</a></li>
         </ul>
-      </div>
-      <div class="sub-group">
-        <p class="sub-group-title">公式SNS</p>
-        <ul class="sub-list">
-          <li><a href="https://www.instagram.com/sanyo_mirai/" target="_blank">Instagram (@sanyo_mirai)</a></li>
-          <li><a href="https://twitter.com/sanyo_mirai" target="_blank">Twitter/X (@sanyo_mirai)</a></li>
-          <li><a href="https://www.tiktok.com/@sanyosyoji" target="_blank">TikTok (@sanyosyoji)</a></li>
-          <li><a href="https://www.youtube.com/watch?v=QzxMcpqP4uc" target="_blank">YouTube</a></li>
+      </li>
+      <li class="cat-mid">
+        <div class="label">会社概要</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/company/about.html" target="_blank">https://sanyo-syoji.co.jp/company/about.html</a></li>
         </ul>
-      </div>
-    </div>
+      </li>
+      <li class="cat-mid">
+        <div class="label">代表者メッセージ</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/company/message.html" target="_blank">https://sanyo-syoji.co.jp/company/message.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">経営理念</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/company/philosophy.html" target="_blank">https://sanyo-syoji.co.jp/company/philosophy.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">社訓</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/company/motto.html" target="_blank">https://sanyo-syoji.co.jp/company/motto.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">行動指針</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/company/guideline.html" target="_blank">https://sanyo-syoji.co.jp/company/guideline.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">人権方針</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/company/humanrightspolicy.html" target="_blank">https://sanyo-syoji.co.jp/company/humanrightspolicy.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">沿革</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/company/history.html" target="_blank">https://sanyo-syoji.co.jp/company/history.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">主要取引先</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/company/customer.html" target="_blank">https://sanyo-syoji.co.jp/company/customer.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">財務情報</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/company/accounts.html" target="_blank">https://sanyo-syoji.co.jp/company/accounts.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">廃棄物処理公表</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/company/release.html" target="_blank">https://sanyo-syoji.co.jp/company/release.html</a></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+
+  <!-- ④ 事業内容 -->
+  <div class="cat-large">
+    <div class="label">事業内容</div>
+    <ul class="cat-mid-list">
+      <li class="cat-mid">
+        <div class="label">事業内容トップ</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/works/index.html" target="_blank">https://sanyo-syoji.co.jp/works/index.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">PC・モバイル機器リサイクル</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/works/service_pc.html" target="_blank">https://sanyo-syoji.co.jp/works/service_pc.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">通信機器リサイクル</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/works/service_telecom.html" target="_blank">https://sanyo-syoji.co.jp/works/service_telecom.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">解体工事</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/works/service_construct.html" target="_blank">https://sanyo-syoji.co.jp/works/service_construct.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">リサイクルフロー</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/works/workflow_flow.html" target="_blank">https://sanyo-syoji.co.jp/works/workflow_flow.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">他社との比較</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/works/chara_compare.html" target="_blank">https://sanyo-syoji.co.jp/works/chara_compare.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">データ管理</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/works/chara_manage.html" target="_blank">https://sanyo-syoji.co.jp/works/chara_manage.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">ゼロエミッション</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/works/chara_zero.html" target="_blank">https://sanyo-syoji.co.jp/works/chara_zero.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">情報セキュリティ</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/works/chara_security.html" target="_blank">https://sanyo-syoji.co.jp/works/chara_security.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">安全管理</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/works/chara_safemng.html" target="_blank">https://sanyo-syoji.co.jp/works/chara_safemng.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">設備・機器</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/works/equip.html" target="_blank">https://sanyo-syoji.co.jp/works/equip.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">許認可</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/works/license.html" target="_blank">https://sanyo-syoji.co.jp/works/license.html</a></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+
+  <!-- ⑤ CSR・環境への取り組み -->
+  <div class="cat-large">
+    <div class="label">CSR・環境への取り組み</div>
+    <ul class="cat-mid-list">
+      <li class="cat-mid">
+        <div class="label">CSRトップ</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/csr/index.html" target="_blank">https://sanyo-syoji.co.jp/csr/index.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">CSR情報</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/csr/csr_info.html" target="_blank">https://sanyo-syoji.co.jp/csr/csr_info.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">未来創造事業部メッセージ</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/csr/message.html" target="_blank">https://sanyo-syoji.co.jp/csr/message.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">清掃活動プロジェクト</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/csr/osouji/index.html" target="_blank">https://sanyo-syoji.co.jp/csr/osouji/index.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">SDGsエコスクール</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/csr/cont_ecoschool.html" target="_blank">https://sanyo-syoji.co.jp/csr/cont_ecoschool.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">エコファースト</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/csr/ecofirst.html" target="_blank">https://sanyo-syoji.co.jp/csr/ecofirst.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">フェスティバルイベント</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/csr/cont_festival.html" target="_blank">https://sanyo-syoji.co.jp/csr/cont_festival.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">環境絵本</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/csr/cont_book.html" target="_blank">https://sanyo-syoji.co.jp/csr/cont_book.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">チャレンジド雇用</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/csr/handicap.html" target="_blank">https://sanyo-syoji.co.jp/csr/handicap.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">BLTプロジェクト</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/csr/bltproject.html" target="_blank">https://sanyo-syoji.co.jp/csr/bltproject.html</a></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+
+  <!-- ⑥ 採用情報 -->
+  <div class="cat-large">
+    <div class="label">採用情報</div>
+    <ul class="cat-mid-list">
+      <li class="cat-mid">
+        <div class="label">採用情報トップ</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/recruit/index.html" target="_blank">https://sanyo-syoji.co.jp/recruit/index.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">採用メッセージ</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/recruit/message.html" target="_blank">https://sanyo-syoji.co.jp/recruit/message.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">会社紹介ムービー</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/recruit/movie.html" target="_blank">https://sanyo-syoji.co.jp/recruit/movie.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">先輩社員からのメッセージ</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/recruit/owkr_01.html" target="_blank">https://sanyo-syoji.co.jp/recruit/owkr_01.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">募集要項</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/recruit/recruit-outline.html" target="_blank">https://sanyo-syoji.co.jp/recruit/recruit-outline.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">応募フォーム</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/recruit/recruit-entry.html" target="_blank">https://sanyo-syoji.co.jp/recruit/recruit-entry.html</a></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+
+  <!-- ⑦ お問い合わせ -->
+  <div class="cat-large">
+    <div class="label">お問い合わせ</div>
+    <ul class="cat-mid-list">
+      <li class="cat-mid">
+        <div class="label">お問い合わせフォーム</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/contact/index.html" target="_blank">https://sanyo-syoji.co.jp/contact/index.html</a></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+
+  <!-- ⑧ サイト情報 -->
+  <div class="cat-large">
+    <div class="label">サイト情報</div>
+    <ul class="cat-mid-list">
+      <li class="cat-mid">
+        <div class="label">プライバシーポリシー</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/info/privacy.html" target="_blank">https://sanyo-syoji.co.jp/info/privacy.html</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">サイトポリシー</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-syoji.co.jp/info/sitepolicy.html" target="_blank">https://sanyo-syoji.co.jp/info/sitepolicy.html</a></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+
+  <!-- ⑨ 関連会社・SNS -->
+  <div class="cat-large">
+    <div class="label">関連会社・SNS</div>
+    <ul class="cat-mid-list">
+      <li class="cat-mid">
+        <div class="label">三洋トラフィコ株式会社</div>
+        <ul class="url-list">
+          <li><a href="https://sanyo-traffico.co.jp/" target="_blank">https://sanyo-traffico.co.jp/</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">データバスターズ株式会社</div>
+        <ul class="url-list">
+          <li><a href="https://www.data-busters.co.jp/" target="_blank">https://www.data-busters.co.jp/</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">Instagram</div>
+        <ul class="url-list">
+          <li><a href="https://www.instagram.com/sanyo_mirai/" target="_blank">https://www.instagram.com/sanyo_mirai/</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">Twitter / X</div>
+        <ul class="url-list">
+          <li><a href="https://twitter.com/sanyo_mirai" target="_blank">https://twitter.com/sanyo_mirai</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">TikTok</div>
+        <ul class="url-list">
+          <li><a href="https://www.tiktok.com/@sanyosyoji" target="_blank">https://www.tiktok.com/@sanyosyoji</a></li>
+        </ul>
+      </li>
+      <li class="cat-mid">
+        <div class="label">YouTube</div>
+        <ul class="url-list">
+          <li><a href="https://www.youtube.com/watch?v=QzxMcpqP4uc" target="_blank">https://www.youtube.com/watch?v=QzxMcpqP4uc</a></li>
+        </ul>
+      </li>
+    </ul>
   </div>
 
 </main>
